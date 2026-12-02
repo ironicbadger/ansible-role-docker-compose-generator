@@ -10,6 +10,12 @@ I wrote the following [blog post](https://blog.ktz.me/docker-compose-generator-v
 
 Import this role into your Ansible setup either as a [git submodule](https://blog.ktz.me/git-submodules-for-fun-and-profit-with-ansible/) or via Ansible Galaxy.
 
+If you use `ansible-core`, install the `community.general` collection on the controller so the role can find compose files in each host's services directory:
+
+```sh
+ansible-galaxy collection install community.general
+```
+
 ### Installing from Ansible Galaxy
 
 Install the latest version:
